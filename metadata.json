@@ -1,0 +1,6 @@
+{
+  "name": "Le Train Rouge de Léo et Mia",
+  "description": "Un livre interactif tactile sans lecture audio et des jeux éducatifs simples pour les enfants de 3 à 4 ans, sur le partage et l'amitié.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
